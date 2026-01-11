@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "428678175498",
+    "project_id": "devinetodolist",
+    "storage_bucket": "devinetodolist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428678175498:android:8f8c318acb9a084dccf8f3",
+        "android_client_info": {
+          "package_name": "com.example.to_do_list_2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "428678175498-9fikpk32bhvhd4jlpjslb2esbh1895vu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx3t3vsmjjMyMJl94ZIqrGYTPJZ3_Nddw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "428678175498-9fikpk32bhvhd4jlpjslb2esbh1895vu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
